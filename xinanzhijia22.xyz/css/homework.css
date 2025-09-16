@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /*background-color: rgb(210, 210, 220);*/
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    /*opacity: 0.6;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    padding: 10px 15px 10px 15px;
+}
+
+.header .submit-count {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    bottom: -5px;
+    border-radius: 5px;
+    transform: translateY(10px);
+    opacity: 0;
+    transition: 0.5s ease;
+    z-index: 100;
+}
+
+.navbar a {
+    position: relative;
+    font-size: 16px;
+    /*color: #fff;*/
+    margin-right: 30px;
+    text-decoration: none;
+    z-index: 200;
+    cursor: pointer;
+}
+.navbar_right a {
+    position: right;
+    font-size: 16px;
+    /*color: #fff;*/
+    margin-right: 30px;
+    text-decoration: none;
+    z-index: 200;
+    cursor: pointer;
+}
+
+@supports (-webkit-appearance: none) {
+    .navbar a:-webkit-any-link {
+        color: #fff;
+        cursor: pointer; /* or cursor: default; */
+        text-decoration: none;
+    }
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+    bottom: -5px;
+    border-radius: 5px;
+    transform: translateY(10px);
+    opacity: 0;
+    transition: 0.5s ease;
+    z-index: 100;
+}
+
+.navbar a:hover:after {
+    transform: translateY(0);
+    opacity: 1;
+    z-index: 100;
+}
+
+.search-bar {
+    color: #fff;
+    font-size: 16px;
+    margin-right: 110px;
+    white-space: nowrap;
+    width: 400px;
+    height: 40px;
+    background-color: transparent;
+    /*border: 2px solid #fff;*/
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    transition: width 0.4s ease, border 0.4s ease;
+    z-index: 100;
+}
+
+.search-bar.expand {
+    width: 250px; /* 展开后的宽度 */
+
+}
+
+.search-bar .text_search {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    outline: hidden;
+    color: #fff;
+    font-size: 16px;
+    padding-left: 10px;
+    transition: width 0.5s ease, placeholder 0.5s ease;
+
+}
+
+.search-bar button {
+    width: 40px;
+    height: 100%;
+    background: transparent;
+    outline: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    margin-left: auto;
+    margin-top: 3px;
+}
+
+.search-bar input::placeholder {
+    color: #fff;
+}
+
+.search-bar button i {
+    font-size: 22px;
+}
+
+.background-image {
+    position: absolute;
+    background-image: url('../assets/img/hengping9.png');
+    background-size: cover; /* 图片保持纵横比，尽可能填满容器 */
+    background-position: center center; /* 图片居中对齐 */
+    width: 100%; /* 宽度100%以填满容器 */
+    height: 100vh; /* 高度100vh，与视窗高度相等 */
+}
+
+.shell {
+    position: relative;
+    min-width: 1000px;
+    display: flex;
+    justify-content: center;
+    /* 设置3d变化 */
+    transform-style: preserve-3d;
+    /* 添加透视效果 */
+    perspective: 900px;
+    flex-wrap: nowrap;
+}
+
+.shell .box {
+    position: relative;
+    width: 250px;
+    height: 350px;
+    transition: 0.3s;
+    overflow: hidden;
+    margin: 30px;
+    transform: rotateY(0deg);
+    transition-delay: .1s;
+    border-radius: 5px;
+    border: #fff 1px solid;
+}
+
+
+/* 当鼠标所有卡片的父元素点shell上时，
+所有卡片像Y轴翻转20度 */
+.shell:hover .box {
+    transform: rotateY(20deg);
+}
+
+/* 当鼠标悬浮在当前卡片上时，当前卡片的翻转角度为0，
+并放大一点二五倍，加个阴影 */
+.shell .box:hover {
+    transform: rotateY(0deg) scale(1.25);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.7);
+    z-index: 1;
+}
+
+/* 当鼠标悬浮在卡片上时，
+当前卡片后面的所有卡片全部都反向翻转负20度 */
+.shell .box:hover~.box {
+    transform: rotateY(-20deg);
+}
+
+.shell .box .images img {
+    width: 100%;
+}
+
+.shell .box .content {
+    position: absolute;
+    top: 0;
+    width: 90%;
+    height: 100%;
+    z-index: 999;
+    padding: 15px;
+}
+
+.shell .box .content h2 {
+    color: rgb(79, 49, 49);
+    transition: 0.3s;
+    font-size: 20px;
+    transform: translateY(-100px);
+}
+
+.shell .box:hover .content h2 {
+    transform: translateY(-10px);
+    margin-top: 20px;
+    text-align: center; /* 将文字居中对齐 */
+}
+
+.shell .box .content p {
+    color: rgb(0, 0, 0);
+    transition: 0.3s;
+    font-size: 14px;
+    transform: translateY(500px);
+    background-color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    /*text-align: center; !* 将文字居中对齐 *!*/
+    margin-left: 50px;
+}
+
+.shell .box:hover .content p {
+    transform: translateY(25px);
+}
+
+.upload-file {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    /*background-color: #f9f9f9;*/
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-top: 5px;
+    overflow: hidden;
+}
+.upload-file{
+    opacity: 0;
+    width: 75%;
+}
+.box:hover .upload-file {
+    opacity: 1;
+}
+
+.upload-file input[type="file"] {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    padding-left: 0px;
+    padding-bottom: 0px;
+    /*border: 1px solid #ccc;*/
+    border-radius: 4px;
+    margin-bottom: 0px;
+    margin-top: 13px;
+    /*margin-right: 15px;*/
+}
+
+.upload-file input[type="submit"] {
+    /*height: 20px;*/
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 7px 20px;
+    cursor: pointer;
+    /*margin-top: -125px;*/
+}
+
+.upload-file input[type="submit"]:hover {
+    background-color: #0056b3;
+}

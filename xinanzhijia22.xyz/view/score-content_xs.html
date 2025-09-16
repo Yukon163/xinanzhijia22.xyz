@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title></title>
+    <link rel="stylesheet" href="../css/score-common.css">
+    <link rel="stylesheet" href="../css/score-style.css">
+    <link rel="stylesheet" type="text/css" href="../css/score-font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/score-bootstrap.min.css">
+    <script src="../js/score.js"></script>
+</head>
+<body class="combody" marginwidth="0" marginheight="0">
+<form>
+<div class="toolbox1">
+    <!-- 过滤条件开始 -->
+    <div class="searchbox">
+        <div class="search_con">
+
+
+              
+
+            <span id="Label6">学院：计算机科学与技术学院</span>
+            <span id="Label9">专业：信息安全</span>
+            <span id="Label8">行政班：22级信息安全2班</span>
+
+        </div>
+        <div class="search-sec">
+            <div class="search_part clearfix">
+                <div class="srhbox">
+                    <span id="Label1">学年：</span>
+                    <select name="ddlXN" id="ddlXN" class="form-control">
+                        <option value=""></option>
+                        <option value="2022-2023">2022-2023</option>
+<!--                        <option value="2023-2024">2023-2024</option>-->
+<!--                        <option value="2024-2025">2024-2025</option>-->
+                    </select>
+                </div>
+                <div class="srhbox">
+                    <span id="Label2">学期：</span>
+                    <select name="ddlXQ" id="ddlXQ" class="form-control">
+                        <option selected="selected" value=""></option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+<!--                        <option value="3">3</option>-->
+
+                    </select>
+                </div>
+                <div class="srhbox">
+                    <input type="submit" name="Button1" value="按学期查询" id="Button1" class="button" onclick="semesterQuery()">
+                </div>
+                <div class="srhbox">
+                    <input type="submit" name="Button5" value="按学年查询" id="Button5" class="button" onclick="yearQuery()">
+                </div>
+                <div class="srhbox">
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="main_box">
+    <div class="mid_box">
+        <div class="mid-box-title">
+            <div class="bgcttit">
+                <p>
+                    <span id="Label4" style="font-size:14pt;font-weight:bold;"></span>
+                </p>
+            </div>
+        </div>
+        <!-- From内容 -->
+        <div class="formbox">
+            <div id="divMxjg" class="formbox-title clearfix">
+                <h3>查询结果
+                </h3>
+
+            </div>
+            <div class="portallet">
+                <span id="Label3"></span> 
+
+                <span id="Label5"></span> 
+            <!--  看看能不能用数据库实现用学号查找姓名然后再这里显示出来的操作  -->
+            </div>
+
+            <div class="portallet">
+
+            </div>
+            <div class="portallet">
+
+            </div>
+
+            <div id="TabTj" width="100%">
+                <div id="row1" class="row">
+                    <div class="col-md-2 col-sm-2">
+                        <span id="zyzrs" style="font-weight:bold;"></span>
+                    </div>
+                    <div class="col-md-5 col-sm-5">
+                        <span id="pjxfjd" style="font-weight:bold;"></span>
+                    </div>
+                    <div class="col-md-2 col-sm-2">
+                        <span id="xfjdzh" style="font-weight:bold;"></span>
+                    </div>
+                    <div class="col-md-3 col-sm-3">
+                        <span id="xftj" style="font-weight:bold;"></span>
+                        <span id="zmc" style="font-weight:bold;"></span>
+                        <span id="xfcj" style="font-weight:bold;"></span>
+                    </div>
+                </div>
+                <div id="row2" class="row">
+                    <div class="col-md-5 col-sm-5">
+                    </div>
+                    <div class="col-md-2 col-sm-2">
+                    </div>
+                    <div class="col-md-5 col-sm-5">
+
+
+                    </div>
+                </div>
+                <div id="row3" class="row">
+                    <div class="col-md-6 col-sm-6 col-ydjg">
+                        <div class="portallet">
+
+
+                        </div>
+                        <div class="portallet">
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-sm-6 col-ydjg">
+                        <div class="portallet">
+
+                        </div>
+                        <div class="bgjj"></div>
+
+                        <div class="portallet">
+
+                        </div>
+                    </div>
+                </div>
+                <div id="row4" class="row">
+                    <div class="col-md-12 col-sm-12 col-ydjg">
+                        <div class="portallet">
+
+                        </div>
+                    </div>
+                </div>
+                <div id="row5" class="row">
+                    <div class="col-md-6 col-sm-6 col-ydjg">
+                        <div class="portallet">
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-sm-6 col-ydjg">
+                        <div class="portallet">
+
+                            <div class="portallet">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="portallet">
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</form>
+
+
+</body>
+</html>

@@ -1,0 +1,375 @@
+<html lang="en" data-theme="cyber-dark" data-redeviation-bs-uid="rngycrivvfd">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" href="../css/self-1.css">
+    <style class="redeviation-bs-style" data-name="content">
+    <script src=".././js/self-setting.js"></script>
+        body > div#redeviation-bs-indicator > div {
+            opacity: 0;
+            pointer-events: none
+        }
+
+        body > #redeviation-bs-overlay.redeviation-bs-visible, body > #redeviation-bs-sidebar.redeviation-bs-visible {
+            opacity: 1;
+            pointer-events: auto
+        }
+
+        body.redeviation-bs-noscroll {
+            overflow: hidden !important
+        }
+
+        body > div#redeviation-bs-indicator > div {
+            position: absolute;
+            transform: translate3d(-24px, 0, 0);
+            top: 0;
+            left: 0;
+            width: 24px !important;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 0 10px 10px 0;
+            transition: opacity .3s, transform .3s;
+            z-index: 2
+        }
+
+        body > div#redeviation-bs-indicator > div > span {
+            background-color: #ffffff;
+            position: absolute;
+            display: block;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%
+        }
+
+        body > div#redeviation-bs-indicator[data-pos=right] {
+            left: auto;
+            right: 0
+        }
+
+        body > div#redeviation-bs-indicator[data-pos=right] > div {
+            transform: translate3d(24px, 0, 0);
+            left: auto;
+            right: 0;
+            border-radius: 10px 0 0 10px
+        }
+
+        body > div#redeviation-bs-indicator.redeviation-bs-fullHeight > div {
+            border-radius: 0
+        }
+
+        body > div#redeviation-bs-indicator.redeviation-bs-hover > div {
+            transform: translate3d(0, 0, 0);
+            opacity: 1
+        }
+
+        body > div#redeviation-bs-indicator[data-pos=left].redeviation-bs-has-lsb {
+            height: 100% !important;
+            top: 0 !important
+        }
+
+        body > div#redeviation-bs-indicator[data-pos=left].redeviation-bs-has-lsb > div {
+            background: rgba(0, 0, 0, 0)
+        }
+
+        body > div#redeviation-bs-indicator[data-pos=left].redeviation-bs-has-lsb > div > span {
+            -webkit-mask-position-y: 20px
+        }
+
+        body > #redeviation-bs-sidebar {
+            width: 350px;
+            max-width: none;
+            height: 0;
+            z-index: 2147483646;
+            background-color: rgba(0, 0, 0, 0.6) !important;
+            color-scheme: auto !important;
+            speak: none;
+            border: none;
+            display: block !important;
+            transform: translate3d(-350px, 0, 0);
+            transition: width 0s .3s, height 0s .3s, opacity .3s, transform .3s
+        }
+
+        body > #redeviation-bs-sidebar[data-pos=right] {
+            left: auto;
+            right: 0;
+            transform: translate3d(350px, 0, 0)
+        }
+
+        body > #redeviation-bs-sidebar.redeviation-bs-visible {
+            width: calc(100% + 350px);
+            height: 100%;
+            transform: translate3d(0, 0, 0);
+            transition: opacity .3s, transform .3s
+        }
+
+        body > #redeviation-bs-sidebar.sidepanel {
+            width: 100% !important
+        }
+
+        body > #redeviation-bs-sidebar.redeviation-bs-hideMask {
+            background: none !important
+        }
+
+        body > #redeviation-bs-sidebar.redeviation-bs-hideMask:not(.redeviation-bs-hover) {
+            width: calc(350px + 50px)
+        }
+
+        body > #redeviation-bs-overlay {
+            width: 100%;
+            max-width: none;
+            height: 100%;
+            z-index: 2147483647;
+            border: none;
+            speak: none;
+            background: rgba(0, 0, 0, 0.5) !important;
+            color-scheme: auto !important;
+            transition: opacity .3s
+        }</style>
+</head>
+<body>
+<div id="app" data-v-app="">
+    <div data-overlayscrollbars-initialize="" class="relative w-screen h-screen print:h-auto print:overflow-auto"
+         data-overlayscrollbars="host">
+        <div class="os-size-observer os-size-observer-appear">
+            <div class="os-size-observer-listener ltr"></div>
+        </div>
+        <div class="os-viewport os-viewport-scrollbar-hidden"
+             style="margin-right: 0px; margin-bottom: 0px; margin-left: 0px; top: 0px; right: auto; left: 0px; width: calc(100% + 0px); padding: 0px;">
+            <div class="w-full min-h-full flex flex-col">
+                <input
+                        id="theme-modal"
+                        class="modal-toggle"
+                        type="checkbox"
+                        name="">
+                <label class="modal cursor-pointer" for="theme-modal">
+                    <label class="modal-box max-w-sm relative bg-neutral shadow-lg" for=""><span
+                            class="text-lg font-bold">个性化 / 语言</span>
+                    </label></label>
+                <div id="page-top"></div>
+
+                <div class="flex-1 flex flex-row self-center w-full p-4 lg:p-6">
+                    <div class="w-72 xl:w-80 hidden lg:flex flex-col xl:ml-12 mt-6 fixed"><h1
+                            class="text-base font-bold">用户设置</h1>
+                        <ul class="menu rounded-box mt-3 p-2">
+                            <li>
+                                <a
+                                        class="btn border-0 text-base focus-visible:outline-current btn-ghost justify-start pr-12 normal-case">
+                                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                         viewBox="0 0 24 24" class="h-6 w-6">
+                                        <g fill="none">
+                                            <path d="M10.987 2.89a.75.75 0 1 0-1.474-.28L8.494 7.999L3.75 8a.75.75 0 1 0 0 1.5l4.46-.002l-.946 5l-4.514.002a.75.75 0 0 0 0 1.5l4.23-.002l-.967 5.116a.75.75 0 1 0 1.474.278l1.02-5.395l5.474-.002l-.968 5.119a.75.75 0 1 0 1.474.278l1.021-5.398l4.742-.002a.75.75 0 1 0 0-1.5l-4.458.002l.946-5l4.512-.002a.75.75 0 1 0 0-1.5l-4.229.002l.966-5.104a.75.75 0 0 0-1.474-.28l-1.018 5.385l-5.474.002l.966-5.107zm-1.25 6.608l5.474-.003l-.946 5l-5.474.002l.946-5z"
+                                                  fill="currentColor"></path>
+                                        </g>
+                                    </svg>
+                                    基本信息</a></li>
+
+                            <li>
+                                <a
+                                        class="btn border-0 text-base focus-visible:outline-current btn-ghost justify-start pr-12 normal-case"
+                                        type="submit">
+                                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                         viewBox="0 0 24 24" class="h-6 w-6">
+                                        <g fill="none">
+                                            <path d="M10.987 2.89a.75.75 0 1 0-1.474-.28L8.494 7.999L3.75 8a.75.75 0 1 0 0 1.5l4.46-.002l-.946 5l-4.514.002a.75.75 0 0 0 0 1.5l4.23-.002l-.967 5.116a.75.75 0 1 0 1.474.278l1.02-5.395l5.474-.002l-.968 5.119a.75.75 0 1 0 1.474.278l1.021-5.398l4.742-.002a.75.75 0 1 0 0-1.5l-4.458.002l.946-5l4.512-.002a.75.75 0 1 0 0-1.5l-4.229.002l.966-5.104a.75.75 0 0 0-1.474-.28l-1.018 5.385l-5.474.002l.966-5.107zm-1.25 6.608l5.474-.003l-.946 5l-5.474.002l.946-5z"
+                                                  fill="currentColor"></path>
+                                        </g>
+                                    </svg>
+                                    修改密码</a></li>
+                            <li></li>
+                        </ul>
+                    </div>
+                    <div class="w-72 xl:w-80 hidden lg:flex flex-col xl:ml-12 mt-6"></div>
+                    <div class="flex-1 lg:p-2 flex flex-col min-w-0">
+                        <form class="flex flex-col space-y-2" action="../self-setting.php" method="post">
+                            <div class="form-control flex-1 min-w-0"><label class="label"><span
+                                    class="label-text opacity-60 font-bold">用户名</span></label>
+                                <div class="tooltip-warning tooltip-bottom tooltip-open flex flex-row flex-1"
+                                     data-tip=""><input 
+                                        class="input backdrop-blur bg-base-content/5 min-w-0 flex-1"
+                                        maxlength="63" 
+                                        placeholder="请输入你的用户名(学号)" 
+                                        type="text"
+                                        tabindex="1"
+                                        name="user_name">
+                                </div>
+                            </div>
+
+                            <div class="form-control flex-1 min-w-0"><label class="label"><span
+                                    class="label-text opacity-60 font-bold">旧密码</span></label>
+                                <div class="tooltip-warning tooltip-bottom tooltip-open flex flex-row flex-1"
+                                     data-tip="">
+                                    <div class="input-group"><span class="bg-base-content/20"><svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                            class="h-5 w-5"><g fill="none"><path
+                                            d="M10 2a3 3 0 0 1 3 3v1h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h1V5a3 3 0 0 1 3-3zm4 5H6a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-4 3.5a1 1 0 1 1 0 2a1 1 0 0 1 0-2zM10 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2z"
+                                            fill="currentColor"></path></g></svg></span><input
+                                            class="input backdrop-blur bg-base-content/5 min-w-0 flex-1 min-w-0"
+                                            placeholder="旧密码" type="password" tabindex="1"
+                                    name="old_pass">
+                                        <button type="button"
+                                                class="btn border-0 text-base focus-visible:outline-current bg-base-content/5 backdrop-blur normal-case" id="ipt">
+                                            <svg xmlns="http://www.w3.org/2000/svg"
+                                                 xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                                 class="w-5 h-5">
+                                                <g fill="none">
+                                                    <path d="M2.854 2.146a.5.5 0 1 0-.708.708l3.5 3.498a8.097 8.097 0 0 0-3.366 5.046a.5.5 0 1 0 .98.204a7.09 7.09 0 0 1 3.107-4.528L7.953 8.66a3.5 3.5 0 1 0 4.886 4.886l4.307 4.308a.5.5 0 0 0 .708-.708l-15-15zm9.265 10.68A2.5 2.5 0 1 1 8.673 9.38l3.446 3.447zm-1.995-4.824l3.374 3.374a3.5 3.5 0 0 0-3.374-3.374zM10 6c-.57 0-1.129.074-1.666.213l-.803-.803A7.648 7.648 0 0 1 10 5c3.693 0 6.942 2.673 7.72 6.398a.5.5 0 0 1-.98.204C16.058 8.327 13.207 6 10 6z"
+                                                          fill="currentColor"></path>
+                                                </g>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-control flex-1 min-w-0"><label class="label"><span
+                                    class="label-text opacity-60 font-bold">新密码</span></label>
+                                <div class="tooltip-warning tooltip-bottom tooltip-open flex flex-row flex-1"
+                                     data-tip="">
+                                    <div class="input-group"><span class="bg-base-content/20"><svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                            class="h-5 w-5"><g fill="none"><path
+                                            d="M10 2a3 3 0 0 1 3 3v1h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h1V5a3 3 0 0 1 3-3zm4 5H6a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-4 3.5a1 1 0 1 1 0 2a1 1 0 0 1 0-2zM10 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2z"
+                                            fill="currentColor"></path></g></svg></span><input
+                                            class="input backdrop-blur bg-base-content/5 min-w-0 flex-1 min-w-0"
+                                            placeholder="新密码" 
+                                            type="password" 
+                                            tabindex="1"
+                                    name="new_pass" id="ipt">
+                                        <button type="button"
+                                                class="btn border-0 text-base focus-visible:outline-current bg-base-content/5 backdrop-blur normal-case">
+                                            <svg xmlns="http://www.w3.org/2000/svg"
+                                                 xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                                 class="w-5 h-5" id=img_svg1>
+                                                <g fill="none">
+                                                    <path d="M2.854 2.146a.5.5 0 1 0-.708.708l3.5 3.498a8.097 8.097 0 0 0-3.366 5.046a.5.5 0 1 0 .98.204a7.09 7.09 0 0 1 3.107-4.528L7.953 8.66a3.5 3.5 0 1 0 4.886 4.886l4.307 4.308a.5.5 0 0 0 .708-.708l-15-15zm9.265 10.68A2.5 2.5 0 1 1 8.673 9.38l3.446 3.447zm-1.995-4.824l3.374 3.374a3.5 3.5 0 0 0-3.374-3.374zM10 6c-.57 0-1.129.074-1.666.213l-.803-.803A7.648 7.648 0 0 1 10 5c3.693 0 6.942 2.673 7.72 6.398a.5.5 0 0 1-.98.204C16.058 8.327 13.207 6 10 6z"
+                                                          fill="currentColor"></path>
+                                                </g>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-control flex-1 min-w-0"><label class="label"><span
+                                    class="label-text opacity-60 font-bold">确认密码</span></label>
+                                <div class="tooltip-warning tooltip-bottom tooltip-open flex flex-row flex-1"
+                                     data-tip="">
+                                    <div class="input-group"><span class="bg-base-content/20"><svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                            class="h-5 w-5"><g fill="none"><path
+                                            d="M10 2a3 3 0 0 1 3 3v1h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h1V5a3 3 0 0 1 3-3zm4 5H6a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-4 3.5a1 1 0 1 1 0 2a1 1 0 0 1 0-2zM10 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2z"
+                                            fill="currentColor"></path></g></svg></span><input
+                                            class="input backdrop-blur bg-base-content/5 min-w-0 flex-1 min-w-0"
+                                            placeholder="再次输入密码" type="password" tabindex="1">
+                                        <button type="button"
+                                                class="btn border-0 text-base focus-visible:outline-current bg-base-content/5 backdrop-blur normal-case">
+                                            <svg xmlns="http://www.w3.org/2000/svg"
+                                                 xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20 20"
+                                                 class="w-5 h-5">
+                                                <g fill="none">
+                                                    <path d="M2.854 2.146a.5.5 0 1 0-.708.708l3.5 3.498a8.097 8.097 0 0 0-3.366 5.046a.5.5 0 1 0 .98.204a7.09 7.09 0 0 1 3.107-4.528L7.953 8.66a3.5 3.5 0 1 0 4.886 4.886l4.307 4.308a.5.5 0 0 0 .708-.708l-15-15zm9.265 10.68A2.5 2.5 0 1 1 8.673 9.38l3.446 3.447zm-1.995-4.824l3.374 3.374a3.5 3.5 0 0 0-3.374-3.374zM10 6c-.57 0-1.129.074-1.666.213l-.803-.803A7.648 7.648 0 0 1 10 5c3.693 0 6.942 2.673 7.72 6.398a.5.5 0 0 1-.98.204C16.058 8.327 13.207 6 10 6z"
+                                                          fill="currentColor"></path>
+                                                </g>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-control flex-1 min-w-0"><label class="label"><span
+                                    class="label-text opacity-60 font-bold"></span></label>
+                                <div class="tooltip-warning tooltip-bottom tooltip-open flex flex-row flex-1">
+                                    <button type="submit"
+                                            class="btn border-0 text-base focus-visible:outline-current btn-primary normal-case flex-1"
+                                            tabindex="4">修改密码
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="w-72 hidden xl:flex mr-12"></div>
+                </div>
+                <div class="h-20 lg:hidden"></div>
+                <div class="dropdown dropdown-top fixed bottom-4 left-4 inline-block lg:hidden"><label
+                        class="btn border-0 text-base focus-visible:outline-current bg-base-content/5 backdrop-blur normal-case h-16 w-16"
+                        tabindex="0">
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                         viewBox="0 0 24 24" class="w-6 h-6">
+                        <g fill="none">
+                            <path d="M2.753 18h18.5a.75.75 0 0 1 .101 1.493l-.101.007h-18.5a.75.75 0 0 1-.102-1.494L2.753 18h18.5h-18.5zm0-6.497h18.5a.75.75 0 0 1 .101 1.493l-.101.007h-18.5a.75.75 0 0 1-.102-1.494l.102-.006h18.5h-18.5zm-.001-6.5h18.5a.75.75 0 0 1 .102 1.493l-.102.007h-18.5A.75.75 0 0 1 2.65 5.01l.102-.007h18.5h-18.5z"
+                                  fill="currentColor"></path>
+                        </g>
+                    </svg>
+                </label>
+                    <ul class="menu dropdown-content mt-3 p-2 shadow-lg bg-neutral rounded-box w-max" tabindex="0">
+                        <li><a aria-current="page"
+                               class="text-primary router-link-exact-active btn border-0 text-base focus-visible:outline-current btn-ghost justify-start pr-12 normal-case">
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                 viewBox="0 0 24 24" class="h-6 w-6">
+                                <g fill="none">
+                                    <path d="M10.987 2.89a.75.75 0 1 0-1.474-.28L8.494 7.999L3.75 8a.75.75 0 1 0 0 1.5l4.46-.002l-.946 5l-4.514.002a.75.75 0 0 0 0 1.5l4.23-.002l-.967 5.116a.75.75 0 1 0 1.474.278l1.02-5.395l5.474-.002l-.968 5.119a.75.75 0 1 0 1.474.278l1.021-5.398l4.742-.002a.75.75 0 1 0 0-1.5l-4.458.002l.946-5l4.512-.002a.75.75 0 1 0 0-1.5l-4.229.002l.966-5.104a.75.75 0 0 0-1.474-.28l-1.018 5.385l-5.474.002l.966-5.107zm-1.25 6.608l5.474-.003l-.946 5l-5.474.002l.946-5z"
+                                          fill="currentColor"></path>
+                                </g>
+                            </svg>
+                            基本信息</a></li>
+                        <a class="btn border-0 text-base focus-visible:outline-current btn-ghost justify-start pr-12 normal-case">
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                 viewBox="0 0 24 24" class="h-6 w-6">
+                                <g fill="none">
+                                    <path d="M10.987 2.89a.75.75 0 1 0-1.474-.28L8.494 7.999L3.75 8a.75.75 0 1 0 0 1.5l4.46-.002l-.946 5l-4.514.002a.75.75 0 0 0 0 1.5l4.23-.002l-.967 5.116a.75.75 0 1 0 1.474.278l1.02-5.395l5.474-.002l-.968 5.119a.75.75 0 1 0 1.474.278l1.021-5.398l4.742-.002a.75.75 0 1 0 0-1.5l-4.458.002l.946-5l4.512-.002a.75.75 0 1 0 0-1.5l-4.229.002l.966-5.104a.75.75 0 0 0-1.474-.28l-1.018 5.385l-5.474.002l.966-5.107zm-1.25 6.608l5.474-.003l-.946 5l-5.474.002l.946-5z"
+                                          fill="currentColor"></path>
+                                </g>
+                            </svg>
+                            修改密码</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="os-scrollbar os-scrollbar-horizontal os-theme-light os-scrollbar-auto-hidden os-scrollbar-handle-interactive os-scrollbar-cornerless os-scrollbar-unusable">
+            <div class="os-scrollbar-track">
+                <div class="os-scrollbar-handle" style="width: 100%;"></div>
+            </div>
+        </div>
+        <div class="os-scrollbar os-scrollbar-vertical os-theme-light os-scrollbar-auto-hidden os-scrollbar-handle-interactive os-scrollbar-cornerless os-scrollbar-unusable">
+            <div class="os-scrollbar-track">
+                <div class="os-scrollbar-handle" style="height: 100%;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="toast toast-end"></div>
+</div>
+
+
+<div id="forest-ext-shadow-host">
+
+</div>
+<bookmark-sidebar-0w80gpamzpua id="redeviation-bs-sidebar" class="notranslate" aria-hidden="true" data-theme="default"
+                               data-pos="right"></bookmark-sidebar-0w80gpamzpua>
+<div id="redeviation-bs-indicator" data-theme="default" style="height: 11%; top: 43.8%;"></div>
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('passwordForm');
+        const usernameInput = document.getElementById('usernameInput'); // Use the appropriate ID or data attribute here
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            // Gather the username data from the div element
+            const userName = usernameInput.textContent; // Or use .innerText or .innerHTML based on your needs
+
+            const oldPassword = form.querySelector('input[name="old_pass"]').value;
+            const newPassword = form.querySelector('input[name="new_pass"]').value;
+
+            const requestData = {
+                user_name: userName,
+                old_pass: oldPassword,
+                new_pass: newPassword
+            };
+
+            // Rest of the AJAX code...
+        });
+    });
+</script>
+
+</html>

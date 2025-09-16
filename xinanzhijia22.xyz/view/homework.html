@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提交作业</title>
+    <script src="../js/homework.js"></script>
+    <link rel="stylesheet" href="../css/homework.css">
+    <!--toast-->
+    <link rel="stylesheet" type="text/css" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+</head>
+
+<body>
+<header class="header" id="page-header">
+    <nav class="navbar">
+        <a href="../helloainhome.php" >Home</a>
+        <a href="../Fishing.php">Fishing</a>
+        <a href="../CyberMuYu.php">CyberMuYu</a>
+        <a href="#" onclick="findFiles()">查询提交情况</a>
+        <a href="../apt-get-file.php">Administer</a>
+    </nav>
+    
+    <div class="search-bar" id="submitCount">作业提交总次数：加载中...</div>
+</header>
+<div class="background-image"></div>
+<div class="shell">
+
+<!--    <img src="../hengping9.jpg" height="5400" width="2700"/>-->
+    <div class="box">
+        <div class="images">
+            <!--      <img src="./image/2.png">-->
+        </div>
+        <div class="content">
+            <h2>网络安全实验(二班)</h2>
+            <form action="../toolawd/doAction.php" method="post" enctype="multipart/form-data" class="upload-file">
+                上传前请编辑好文件名:</br>
+                <input type="file" name="myFile1" id=""><br/>
+                <input type="submit" value="上传作业">
+            </form>
+            <p style="background: transparent">
+                <strong>教师：</strong>孟昭逸<br>
+                <strong>教室：</strong>笃南A106<br>
+                <strong>上课时间：</strong>周二晚上
+            </p>
+        </div>
+    </div>
+    <div class="box">
+        <div class="images">
+            <!--      <img src="./image/3.png">-->
+        </div>
+        <div class="content">
+            <h2>逆向工程</h2>
+            <form action="../toolawd/doAction_ldfx.php" method="post" enctype="multipart/form-data" class="upload-file">
+                文件名及格式示例（学号_姓名_Lab0.pdf）:</br>
+                <input type="file" name="myFile2" id=""><br/>
+                <input type="submit" value="上传作业">
+            </form>
+            <p style="background: transparent">
+                <strong>教师：</strong>杨明<br>
+                <strong>教室：</strong>笃行南楼<br>
+                <strong>上课时间：</strong>周二下午
+            </p>
+        </div>
+    </div>
+    <div class="box">
+        <div class="images">
+            <!--      <img src="./image/4.png">-->
+        </div>
+        <div class="content">
+            <h2>网络安全（二班）</h2>
+            <form action="../toolawd/doAction2.php" method="post" enctype="multipart/form-data" class="upload-file">
+                上传前请编辑好文件名:</br>
+                <input type="file" name="myFile3" id=""><br/>
+                <input type="submit" value="上传作业">
+            </form>
+            <p style="background: transparent">
+                <strong>教师：孟昭逸</strong><br>
+                <strong>教室：C406</strong><br>
+                <strong>上课时间：周二34</strong>
+            </p>
+        </div>
+    </div>
+
+</div>
+<div class="overlay"></div>
+</body>
+<script>
+    fetch('../count.txt')
+        .then(response => response.text())
+        .then(data => {
+            const count = parseInt(data.trim());
+            document.getElementById('submitCount').innerText = `作业提交总次数：${count}`;
+        })
+        .catch(error => {
+            console.error('无法加载 count.txt:', error);
+            document.getElementById('submitCount').innerText = '作业提交总次数：无法加载';
+        });
+</script>
+
+</html>

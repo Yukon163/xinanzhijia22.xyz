@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>login</title>
+    <link href="../css/Login2_Style_fish.css" rel='stylesheet'>
+    <script src="../js/login2_fish.js"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!--toast-->
+    <link rel="stylesheet" type="text/css" href="/css/toast.css">
+    <script src="/js/toast.js"></script>
+</head>
+<body>
+<header class="header">
+    <nav class="navbar">
+        <a href="#" onclick="plsLogin()">Home</a>
+        <a href="#" onclick="plsLogin()">Portfolio</a>
+        <a href="#" onclick="plsLogin()">About</a>
+        <a href="#" onclick="plsLogin()">Contact</a>
+        <a href="#" onclick="plsLogin()">Help</a>
+        <a href="../apt-get-file.php">Administer</a>
+        <!--        <a href="CyberMuYu.html">CyberMuYu</a>-->
+    </nav>
+    <form action="" class="search-bar">
+        <input type="text" placeholder="" id="searchInput" disabled>
+        <button onclick="searchinput()"><i class="bx bx-search"></i></button>
+    </form>
+</header>
+<div class="background"></div>
+<!--LOGIN FORM CREATION-->
+<div class="container">
+    <div class="item">
+        <h2 class="logo"><i class='bx bxl-xing'></i>22信息安全</h2>
+        <div class="text-item">
+            <h2>Welcome <br>To Our CyberHome！
+            </h2>
+            <p style="text-indent: 2em">
+                我们各自奔赴着素未谋面的远方，追寻来途的意义，恰巧让零碎的岛屿遇见了海，漂泊不定的船停留在海岸。我们共同汇聚在这班级之家，感谢我们的相遇。</p>
+
+            <!--            <div class="social-icon">-->
+            <!--                <a href="#"><i class='bx bxl-facebook'></i></a>-->
+            <!--                <a href="#"><i class='bx bxl-twitter'></i></a>-->
+            <!--                <a href="#"><i class='bx bxl-youtube'></i></a>-->
+            <!--                <a href="#"><i class='bx bxl-instagram'></i></a>-->
+            <!--                <a href="#"><i class='bx bxl-linkedin'></i></a>-->
+            <!--            </div>-->
+        </div>
+    </div>
+    <!--SIGN UP FORM CREATION-->
+    <div class="login-section">
+        <div class="form-box login">
+            <form action="../Fishing.php" method="post">
+                <h2>Sign In</h2>
+                <div class="input-box">
+                    <span class="icon"><i class='bx bxs-user'></i></span>
+                    <input type="text" name="username" id="username" required>
+                    <label for="username">Username</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><i class='bx bxs-lock-alt'></i></span>
+                    <input type="password" name="password" id="password" required>
+                    <label for="password">Password</label>
+                </div>
+                
+                <div class="input-box">
+                    <!--<span class="icon"><i class='bx bxs-lock-alt'></i></span>-->
+                    <img src="../toolawd/code.php" class="yzm-img">
+                    <input id="yanzhengma" class="input-yanzhengma" name="captcha">
+                    <label >验证码</label>
+                </div>
+                
+                <!--<div class="yanzhengma">-->
+                <!--    <div class="img_submit">-->
+                <!--        <img src="../toolawd/code.php">-->
+                <!--    </div>-->
+                <!--    <input class="text1" placeholder="验证码：" name="captcha" required>-->
+                <!--</div>-->
+                
+                <div class="rememberpassword">
+                    <label for="checkbox"><input type="checkbox" id="checkbox">Remember Me</label>
+                    <a href="#" onclick="building()">Forget Password</a>
+                </div>
+
+                <!--<div class="yanzhengma">
+                    <form method="post" action="" class="container">
+                        <a class="text">验证码:</a>
+                        <input type="text" size="10" name="a" class="text"/>
+                        <img src="assets/img/yanzhengma.png" class="yanzhengma">
+                        &lt;!&ndash;<img src="next1.php"/>  //跳转到后端的图像&ndash;&gt;
+                        <input type="submit" name="submit" value="提交"/>
+                    </form>
+                </div>-->
+                <button class="btn1" type="submit">Login In</button>
+                <div class="create-account">
+                    <p>Create A New Account? <a href="#" class="register-link" onclick="active_SignUp()"> Sign Up</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+
+        <div class="noEmail">
+        <div class="form-box register">
+            <div class="form1-container">
+                <form method="post" class="form1" action="../index.php" onclick="submitForm(event)">
+
+                    <h2>Sign Up</h2>
+
+                    <div class="input-box">
+                        <span class="icon"><i class='bx bxs-user'></i></span>
+                        <input type="text" name="username2" id="username2" required>
+                        <label for="username2">Username</label>
+                    </div>
+
+                    <div class="input-box">
+                        <span class="icon"><i class='bx bxs-lock-alt'></i></span>
+                        <input type="password" name="password2" id="password2" required>
+                        <label for="password2">Password</label>
+                    </div>
+
+                    <!--<form action="../index.php" method="post">-->
+
+                    <!--        <div class="box">-->
+                    <!--<span>发送验证码：</span>-->
+                    <!--<input type="text">-->
+                    <!--<button>发送</button></div>-->
+                    <div class="register-btn">
+                        <button class="btn2" type="submit" onclick="submitForm1(event)">Sign Up</button>
+                    </div>
+                    <div class="create-account">
+                        <p>Already Have An Account? <a href="#" class="login-link" onclick="active_SignIn()"> Sign In</a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <!--<form id="myForm" action="../index.php" class="myForm" method="post">-->
+            <!--    <div class="input-box">-->
+            <!--        <span class="icon"><i class='bx bxs-envelope'></i></span>-->
+            <!--        <input type="email" name="email" id="email" required>-->
+            <!--        <label for="email">Email</label>-->
+
+            <!--    </div>-->
+
+            <!--    <div class="yanzhengma">-->
+            <!--        <label for="verificationCode">-->
+            <!--            <input type="text3" class="text2" placeholder="检查邮箱中的验证码..." id="verificationCode" name="sendmail"></label>-->
+
+            <!--        <button class="button" type="submit" onclick="submitForm(event)">点击发送验证码</button>-->
+            <!--    </div>-->
+            <!--</form>-->
+        </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

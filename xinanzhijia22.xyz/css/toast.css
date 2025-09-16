@@ -1,0 +1,46 @@
+.toast {
+    visibility: hidden;
+    min-width: 250px;
+    /*background: hsla(0, 0%, 100%, .75);*/
+    background-color: rgba(195, 232, 255, 0.57);  /* 使用更浅的颜色 
+    color: #333;  /* 更深的文字颜色 */
+    text-align: center;
+    border-radius: 10px;  /* 圆角 */
+    padding: 16px;
+    position: fixed;
+    z-index: 1;
+    right: 30px;   /* 调整为右侧 */
+    top: 30px;     /* 调整为顶部 */
+    font-size: 17px;
+    opacity: 0;    /* 添加初始透明度 */
+    transition: opacity 0.5s ease;  /* 平滑过渡效果 */
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);  /* 添加背景模糊效果 */
+}
+
+.toast.show {
+    visibility: visible;
+    opacity: 1;  /* 显示时不透明 */
+    -webkit-animation: fadein 0.5s forwards, fadeout 0.5s 2.5s forwards; /* 使用 forwards 保持最终状态 */
+    animation: fadein 0.5s forwards, fadeout 0.5s 2.5s forwards;
+}
+
+@-webkit-keyframes fadein {
+    from {transform: translateY(-10px); opacity: 0;}  /* 从上方滑入 */
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+    from {opacity: 1;} 
+    to {opacity: 0;}
+}
+
+@keyframes fadein {
+    from {transform: translateY(-10px); opacity: 0;}  /* 从上方滑入 */
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes fadeout {
+    from {opacity: 1;} 
+    to {opacity: 0;}
+}
